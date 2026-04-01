@@ -1,0 +1,57 @@
+/* frontend/src/styles/Home.css */
+
+.hero { background: var(--color-white); padding: 80px 0; border-bottom: 1px solid var(--color-border); }
+.hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.hero-text  { max-width: 520px; }
+
+.hero-label {
+  font-size: 0.85rem; font-weight: 600;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--color-accent); margin-bottom: 16px;
+}
+.hero-title { font-family: var(--font-heading); font-size: 3.2rem; line-height: 1.15; color: var(--color-dark); margin-bottom: 20px; }
+.hero-title span { color: var(--color-accent); font-style: italic; }
+.hero-desc  { color: var(--color-muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 32px; max-width: 400px; }
+.hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.hero-visual { position: relative; flex-shrink: 0; }
+.hero-circle {
+  width: 280px; height: 280px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-light), var(--color-border));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 100px; border: 2px solid var(--color-border);
+}
+.hero-badge {
+  position: absolute; bottom: 20px; right: -10px;
+  background: var(--color-accent); color: white;
+  padding: 8px 18px; border-radius: 20px;
+  font-size: 0.85rem; font-weight: 600;
+}
+
+.features-strip { background: var(--color-dark); padding: 28px 0; }
+.features-inner { display: flex; gap: 40px; justify-content: center; flex-wrap: wrap; }
+.feature-item   { display: flex; align-items: center; gap: 14px; color: white; }
+.feature-icon   { font-size: 1.8rem; }
+.feature-item strong { display: block; font-size: 0.95rem; font-weight: 600; }
+.feature-item p { font-size: 0.82rem; color: #aaa; margin: 0; }
+
+.featured-section { background: var(--color-light); }
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) { .products-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px) {
+  .hero-title { font-size: 2.2rem; }
+  .hero-inner { flex-direction: column; text-align: center; }
+  .hero-buttons { justify-content: center; }
+  .hero-visual { display: none; }
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .products-grid { grid-template-columns: 1fr; }
+  .hero-title { font-size: 1.8rem; }
+}

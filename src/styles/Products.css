@@ -1,0 +1,13 @@
+/* frontend/src/styles/Products.css */
+
+.products-page { min-height: 70vh; }
+
+.products-grid-full {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) { .products-grid-full { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px)  { .products-grid-full { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px)  { .products-grid-full { grid-template-columns: 1fr; } }
