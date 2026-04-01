@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/omar-44-wael/frontfinal.git/static/css/main.6266dcbf.css",
-    "main.js": "/omar-44-wael/frontfinal.git/static/js/main.df245962.js",
-    "index.html": "/omar-44-wael/frontfinal.git/index.html",
-    "main.6266dcbf.css.map": "/omar-44-wael/frontfinal.git/static/css/main.6266dcbf.css.map",
-    "main.df245962.js.map": "/omar-44-wael/frontfinal.git/static/js/main.df245962.js.map"
+    "main.css": "/frontfinal/static/css/main.6266dcbf.css",
+    "main.js": "/frontfinal/static/js/main.df245962.js",
+    "index.html": "/frontfinal/index.html",
+    "main.6266dcbf.css.map": "/frontfinal/static/css/main.6266dcbf.css.map",
+    "main.df245962.js.map": "/frontfinal/static/js/main.df245962.js.map"
   },
   "entrypoints": [
     "static/css/main.6266dcbf.css",
